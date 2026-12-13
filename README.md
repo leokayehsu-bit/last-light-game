@@ -1,0 +1,95 @@
+# Last Light
+
+**One Hunter. Five Runners. Hold out until dawn.**
+
+Last Light is a 2D chase platformer for six players. Five Runners light beacons to bring the dawn closer.
+One Hunter puts them out, one Runner at a time. Bots fill every seat without a player, so you can play
+alone, with a few friends, or with a full room.
+
+![The Hunter closing in on two Runners at a beacon](images/chase.jpg)
+
+## Download
+
+| | |
+| --- | --- |
+| **Mac** (macOS 12 or newer, Apple silicon and Intel) | [LastLight-Mac.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Mac.zip) |
+| **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
+
+The game is free. Current build: **0.7**. Everyone in a room needs the same build.
+
+### Opening it on a Mac
+
+1. Unzip the download and double-click **Last Light**.
+2. The app is signed and checked by Apple, so it opens like any other downloaded app.
+3. The first time you host or join a room, macOS asks whether Last Light may find devices on your local
+   network. Choose **Allow**, or rooms on your Wi-Fi will not show up.
+
+### Opening it on Windows
+
+1. Unzip the whole folder somewhere (do not run it from inside the zip).
+2. Run **Last Light.exe**.
+3. Windows will probably show "Windows protected your PC", because the game is not signed for Windows.
+   Choose **More info**, then **Run anyway**.
+
+The Windows build has not been tested on many PCs yet. If it does not start for you, please
+[open an issue](https://github.com/leokayehsu-bit/last-light-game/issues) and say what happened.
+
+## How a round works
+
+- **Runners** win by lasting until dawn. Every beacon they light brings dawn closer. A beacon is lit with a
+  short task: Strike, Runes, Steady, Sparks or Ferry.
+- **The Hunter** wins by putting every Runner out before dawn. A Runner's first hit injures her and the
+  second puts her down. A teammate can revive her once; left down too long, or downed a second time, she
+  is out.
+- A Runner who is out becomes an **ember** that can still help a little, or can **spectate** teammates.
+- There are 14 characters, each with their own kit, and six maps.
+
+![A beacon is lit](images/beacon.jpg)
+
+## Controls
+
+Keys can be changed in **Settings > Controls**. Press **F1** in a round to see them.
+
+| Action | Keyboard | Gamepad |
+| --- | --- | --- |
+| Move, aim | Arrow keys | Left stick or d-pad |
+| Jump (hold to go higher) | C or Space | A |
+| Dash (Runner) / Attack (Hunter) | X | X or RT |
+| Slide, crouch / Feint (Hunter) | Z | B or LT |
+| Interact (beacon, revive, shutter) | V | Y |
+| Ability 1 | A | LB |
+| Ability 2 | S | RB |
+| Howl (Hunter) | D | LT |
+| Drop through a platform | Down + C | Down + A |
+| Wall kick | C on a wall | A on a wall |
+| Pause | Esc | Start |
+
+## Playing with other people
+
+![The main menu](images/menu.jpg)
+
+- **Play vs Bots**: a round on your own, as a Runner or as the Hunter.
+- **Find Game**: pick a role and a map and press Search. You are put in a room with other people who are
+  searching.
+- **Browse Lobbies**: a list of public rooms, and of rooms on your own Wi-Fi.
+- **Host Game**: opens a room. Share the room code on screen with your friends. Use the 5-letter internet
+  code for friends somewhere else, or the longer code for people on the same Wi-Fi.
+- **Join Game**: type a code a friend gave you.
+
+In the room, everyone picks a role and a kit and presses **Ready**. The host picks the map and presses
+**Start Game**.
+
+**Watching.** Set your role to **Spectator** to only watch. If you join a room while a round is running,
+you watch that round and can take a seat when it ends.
+
+**The online server is small and free.** It sleeps when nobody is playing, so the first connection of
+the day can take up to a minute. If it is busy or down, rooms on the same Wi-Fi still work.
+
+## Problems and ideas
+
+Found a bug, or have an idea? [Open an issue](https://github.com/leokayehsu-bit/last-light-game/issues).
+
+---
+
+Last Light is free to download and play. This page holds the downloads only; the game's source code,
+art and sound are not open source.
