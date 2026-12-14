@@ -15,7 +15,7 @@ alone, with a few friends, or with a full room.
 | **Mac** (macOS 12 or newer, Apple silicon and Intel) | [LastLight-Mac.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Mac.zip) |
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 
-The game is free. Current build: **0.7**. Everyone in a room needs the same build.
+The game is free. Current build: **0.8**. Everyone in a room needs the same build.
 
 ### Opening it on a Mac
 
@@ -57,8 +57,8 @@ Keys can be changed in **Settings > Controls**. Press **F1** in a round to see t
 | Dash (Runner) / Attack (Hunter) | X | X or RT |
 | Slide, crouch / Feint (Hunter) | Z | B or LT |
 | Interact (beacon, revive, shutter) | V | Y |
-| Ability 1 | A | LB |
-| Ability 2 | S | RB |
+| Ability 1 | Left Shift or A | LB |
+| Ability 2 | Left Option (Alt on Windows) or Left Control | RB |
 | Howl (Hunter) | D | LT |
 | Drop through a platform | Down + C | Down + A |
 | Wall kick | C on a wall | A on a wall |
