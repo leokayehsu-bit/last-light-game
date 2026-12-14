@@ -14,6 +14,7 @@ alone, with a few friends, or with a full room.
 | --- | --- |
 | **Mac** (macOS 12 or newer, Apple silicon and Intel) | [LastLight-Mac.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Mac.zip) |
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
+| **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
 The game is free. Current build: **0.8**. Everyone in a room needs the same build.
 
@@ -33,6 +34,17 @@ The game is free. Current build: **0.8**. Everyone in a room needs the same buil
 
 The Windows build has not been tested on many PCs yet. If it does not start for you, please
 [open an issue](https://github.com/leokayehsu-bit/last-light-game/issues) and say what happened.
+
+### Opening it on Linux
+
+1. Unzip the whole folder somewhere.
+2. Run **Last Light.x86_64** (double-click it, or `./"Last Light.x86_64"` in a terminal from that folder).
+   If your file manager will not run it, make it runnable first: `chmod +x "Last Light.x86_64"`.
+3. On a Steam Deck, add **Last Light.x86_64** to Steam as a non-Steam game (in Desktop Mode) and launch it
+   from Game Mode.
+
+The Linux build is new in 0.8 and has not been tested on Linux yet. If it does not start for you, please
+[open an issue](https://github.com/leokayehsu-bit/last-light-game/issues) and say which Linux you use and what happened.
 
 ## How a round works
 
