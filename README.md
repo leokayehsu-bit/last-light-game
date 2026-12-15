@@ -16,7 +16,7 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.8**. Everyone in a room needs the same build.
+The game is free. Current build: **0.9**. Everyone in a room needs the same build.
 
 ### Opening it on a Mac
 
@@ -43,7 +43,7 @@ The Windows build has not been tested on many PCs yet. If it does not start for 
 3. On a Steam Deck, add **Last Light.x86_64** to Steam as a non-Steam game (in Desktop Mode) and launch it
    from Game Mode.
 
-The Linux build is new in 0.8 and has not been tested on Linux yet. If it does not start for you, please
+The Linux build has not been tested on Linux yet. If it does not start for you, please
 [open an issue](https://github.com/leokayehsu-bit/last-light-game/issues) and say which Linux you use and what happened.
 
 ## How a round works
@@ -57,6 +57,16 @@ The Linux build is new in 0.8 and has not been tested on Linux yet. If it does n
 - There are 14 characters, each with their own kit, and six maps.
 
 ![A beacon is lit](images/beacon.jpg)
+
+## Levels and unlocks
+
+Every round you finish pays XP, win or lose. There are 30 levels, four mastery ranks for each character and
+16 goals. They unlock outfit dyes, dash trails and titles, which you put on in **Wardrobe & Goals** on the
+main menu.
+
+Unlocks only change how you look. All 14 characters and six maps are open from the start.
+
+![The Wardrobe & Goals screen](images/wardrobe.jpg)
 
 ## Controls
 
