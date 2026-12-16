@@ -18,7 +18,7 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.11**. Get everyone in your room on the newest one.
+The game is free. Current build: **0.12**. Get everyone in your room on the newest one.
 
 ### Updates
 
@@ -65,6 +65,22 @@ The Linux build has not been tested on Linux yet. If it does not start for you, 
 - There are 14 characters, each with their own kit, and six maps.
 
 ![A beacon is lit](images/beacon.jpg)
+
+## Twists
+
+Each round can have one surprise rule. The game picks one at random, or you can choose one yourself. Pick
+**Plain night** for the normal rules.
+
+| Twist | What changes |
+| --- | --- |
+| **Thunderstorm** | Lightning shows everyone to everyone for a moment. Thunder warns you first. |
+| **Overcharged** | Abilities come back twice as fast, on both sides. |
+| **Moonfall** | Low gravity, and a slightly longer night. |
+| **The Mark** | One Runner carries a flame that keeps showing her to the Hunter, but she runs and works faster. Touch a teammate to pass it on. |
+| **Brittle** | One hit puts a Runner down, but revives are faster and never run out. |
+| **Rush hour** | Everyone moves faster and beacons light faster. |
+
+Twisted nights pay 10% more XP.
 
 ## Levels and unlocks
 
@@ -116,8 +132,8 @@ Keys can be changed in **Settings > Controls**. Press **F1** in a round to see t
   code for friends somewhere else, or the longer code for people on the same Wi-Fi.
 - **Join Game**: type a code a friend gave you.
 
-In the room, everyone picks a role and a kit and presses **Ready**. The host picks the map and presses
-**Start Game**.
+In the room, everyone picks a role and a kit and presses **Ready**. The host picks the map and the twist
+and presses **Start Game**.
 
 **Watching.** Set your role to **Spectator** to only watch. If you join a room while a round is running,
 you watch that round and can take a seat when it ends.
