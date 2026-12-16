@@ -16,7 +16,13 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.9**. Everyone in a room needs the same build.
+The game is free. Current build: **0.10**. Get everyone in your room on the newest one.
+
+### Updates
+
+From 0.10 on, the game tells you when a new version is out. Click the gold **Update** card on the main menu to see
+what is new and install it. If you have 0.9 or older, download 0.10 here once, by hand. If updating ever fails, you
+keep the version you have and can download the new one here.
 
 ### Opening it on a Mac
 
@@ -67,6 +73,16 @@ main menu.
 Unlocks only change how you look. All 14 characters and six maps are open from the start.
 
 ![The Wardrobe & Goals screen](images/wardrobe.jpg)
+
+## Accounts
+
+You can play without one. An account keeps your level, goals and clothes the same on every computer you sign in on.
+
+- It is a name and a password, with **no e-mail**. Other players see the name, so do not use your real one.
+- The game never sends your password itself, only a key made from it. Still, pick one you use nowhere else.
+- You get a **recovery code** when you create the account. Write it down: without it and without your password, nobody
+  can get the account back.
+- You can delete the account in the game at any time (**Account > Delete account**).
 
 ## Controls
 
