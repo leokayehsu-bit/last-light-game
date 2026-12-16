@@ -1,3 +1,5 @@
+<img src="images/icon.png" width="128" alt="The Last Light icon: claws closing on a candle flame">
+
 # Last Light
 
 **One Hunter. Five Runners. Hold out until dawn.**
@@ -16,12 +18,12 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.10**. Get everyone in your room on the newest one.
+The game is free. Current build: **0.11**. Get everyone in your room on the newest one.
 
 ### Updates
 
 From 0.10 on, the game tells you when a new version is out. Click the gold **Update** card on the main menu to see
-what is new and install it. If you have 0.9 or older, download 0.10 here once, by hand. If updating ever fails, you
+what is new and install it. If you have 0.9 or older, download the newest one here once, by hand. If updating ever fails, you
 keep the version you have and can download the new one here.
 
 ### Opening it on a Mac
