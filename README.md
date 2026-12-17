@@ -18,7 +18,7 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.13**. Get everyone in your room on the newest one.
+The game is free. Current build: **0.14**. Get everyone in your room on the newest one.
 
 ### Updates
 
