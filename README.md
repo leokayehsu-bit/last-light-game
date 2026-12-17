@@ -2,8 +2,6 @@
 
 # Last Light
 
-**One Hunter. Five Runners. Hold out until dawn.**
-
 Last Light is a 2D chase platformer for six players. Five Runners light beacons to bring the dawn closer.
 One Hunter puts them out, one Runner at a time. Bots fill every seat without a player, so you can play
 alone, with a few friends, or with a full room.
