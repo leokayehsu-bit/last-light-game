@@ -18,7 +18,7 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.12**. Get everyone in your room on the newest one.
+The game is free. Current build: **0.13**. Get everyone in your room on the newest one.
 
 ### Updates
 
@@ -82,13 +82,16 @@ Each round can have one surprise rule. The game picks one at random, or you can 
 
 Twisted nights pay 10% more XP.
 
-## Levels and unlocks
+## Levels, embers and skins
 
-Every round you finish pays XP, win or lose. There are 30 levels, four mastery ranks for each character and
-16 goals. They unlock outfit dyes, dash trails and titles, which you put on in **Wardrobe & Goals** on the
+Every round you finish pays XP, win or lose. There are 30 levels, six mastery ranks for each character, and
+goals. They unlock outfit dyes, dash trails and titles, which you put on in **Wardrobe & Goals** on the
 main menu.
 
-Unlocks only change how you look. All 14 characters and six maps are open from the start.
+Rounds and levels also pay **embers**, which buy skins. Every character has 12: nine to buy, one for a hard goal, and two
+for mastery ranks 5 and 6. Embers are only earned by playing. They cannot be bought with money.
+
+Unlocks only change how you look, and some Hunter skins also change the chase music. All 14 characters and six maps are open from the start.
 
 ![The Wardrobe & Goals screen](images/wardrobe.jpg)
 
@@ -111,7 +114,10 @@ Keys can be changed in **Settings > Controls**. Press **F1** in a round to see t
 | Move, aim | Arrow keys | Left stick or d-pad |
 | Jump (hold to go higher) | C or Space | A |
 | Dash (Runner) / Attack (Hunter) | X | X or RT |
-| Slide, crouch / Feint (Hunter) | Z | B or LT |
+| Slide, crouch (Runner) | Z | B or LT |
+| Pounce (Hunter) | Z | B |
+| Feint (Hunter) | Z early in a swing | B early in a swing |
+| Leap (Hunter) | Up + X | Up + X |
 | Interact (beacon, revive, shutter) | V | Y |
 | Ability 1 | Left Shift or A | LB |
 | Ability 2 | Left Option (Alt on Windows) or Left Control | RB |
