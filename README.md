@@ -18,7 +18,7 @@ alone, with a few friends, or with a full room.
 | **Windows** (64-bit) | [LastLight-Windows.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Windows.zip) |
 | **Linux** (64-bit x86, also Steam Deck) | [LastLight-Linux.zip](https://github.com/leokayehsu-bit/last-light-game/releases/latest/download/LastLight-Linux.zip) |
 
-The game is free. Current build: **0.14**. Get everyone in your room on the newest one.
+The game is free. Current build: **0.15**. Get everyone in your room on the newest one.
 
 ### Updates
 
@@ -62,7 +62,7 @@ The Linux build has not been tested on Linux yet. If it does not start for you, 
   second puts her down. A teammate can revive her once; left down too long, or downed a second time, she
   is out.
 - A Runner who is out becomes an **ember** that can still help a little, or can **spectate** teammates.
-- There are 14 characters, each with their own kit, and six maps.
+- There are 14 characters, each with their own kit, and nine maps.
 
 ![A beacon is lit](images/beacon.jpg)
 
@@ -88,10 +88,10 @@ Every round you finish pays XP, win or lose. There are 30 levels, six mastery ra
 goals. They unlock outfit dyes, dash trails and titles, which you put on in **Wardrobe & Goals** on the
 main menu.
 
-Rounds and levels also pay **embers**, which buy skins. Every character has 12: nine to buy, one for a hard goal, and two
-for mastery ranks 5 and 6. Embers are only earned by playing. They cannot be bought with money.
+Rounds and levels also pay **embers**, which buy skins. Every character has 14: eleven to buy, one for a hard goal, and two
+for mastery ranks 5 and 6. The rarest, the Mythic skins, have their own animations. Embers are only earned by playing. They cannot be bought with money.
 
-Unlocks only change how you look, and some Hunter skins also change the chase music. All 14 characters and six maps are open from the start.
+Unlocks only change how you look, and some Hunter skins also change the chase music. All 14 characters and nine maps are open from the start.
 
 ![The Wardrobe & Goals screen](images/wardrobe.jpg)
 
@@ -123,8 +123,15 @@ Keys can be changed in **Settings > Controls**. Press **F1** in a round to see t
 | Ability 2 | Left Option (Alt on Windows) or Left Control | RB |
 | Howl (Hunter) | D | LT |
 | Drop through a platform | Down + C | Down + A |
+| Quick chat | Hold T | Right stick |
+| Emotes | Hold G | Hold Back, then right stick |
 | Wall kick | C on a wall | A on a wall |
 | Pause | Esc | Start |
+
+## Chat
+
+Quick lines and emotes work in a round, in the lobby and on the results screen. Typed chat works in private rooms,
+between rounds. You can mute a player, or turn chat off, in **Settings**.
 
 ## Playing with other people
 
